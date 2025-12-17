@@ -1,0 +1,136 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  background-color: #D8C4B3; 
+  color: #3D302B; 
+}
+
+header {
+  background-color: #E7DCD5; 
+  color: #2F241F; 
+  padding: 20px 40px;
+  text-align: center;
+  border-bottom: 1px solid #C0AF9F; 
+}
+
+nav {
+  background-color: #A38C7D; 
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px 0;
+}
+
+nav a {
+  color: #E7DCD5; 
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, text-decoration 0.3s; 
+}
+
+nav a:hover, nav a.active {
+  color: #3D302B; 
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #F7E4C2; 
+  text-align: center;
+  padding: 60px 20px;
+  color: #2F241F; 
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: #3D302B; 
+}
+
+.content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #D8C4B3; 
+}
+
+.card {
+  background-color: #E7DCD5; 
+  border-radius: 8px;
+  border: 1px solid #C0AF9F; 
+  padding: 20px;
+  text-align: center;
+}
+
+.card h3 {
+  color: #2F241F; 
+}
+
+.card h2 {
+  color: #3D302B; 
+}
+
+.card p {
+  color: #555; 
+}
+
+.card p del {
+  color: #888; 
+}
+
+button {
+  background-color: #3D302B; 
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5A4A41; 
+}
+
+footer {
+  background-color: #2F241F; 
+  color: #E7DCD5; 
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+}
+
+.video-container {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #F7E4C2; 
+  border-top: 1px solid #C0AF9F; 
+  border-bottom: 1px solid #C0AF9F; 
+}
+
+.video-container h2 {
+  font-size: 2.2em;
+  color: #2F241F; 
+  margin-bottom: 25px;
+}
+
+.video-container video {
+  width: 40%; 
+  max-width: 100%; 
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #C0AF9F; 
+}
